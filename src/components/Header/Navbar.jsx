@@ -3,9 +3,9 @@ import React from 'react';
 const Navbar = () => {
 
     const links = <>
-        <li className='cursor-pointer font-medium'>Home</li>
-        <li className='cursor-pointer font-medium'>listed Books</li>
-        <li className='cursor-pointer font-medium'>Pages to Read</li>
+        <li className='cursor-pointer text-base'>Home</li>
+        <li className='cursor-pointer text-base'>listed Books</li>
+        <li className='cursor-pointer text-base'>Pages to Read</li>
     </>
 
     return (
